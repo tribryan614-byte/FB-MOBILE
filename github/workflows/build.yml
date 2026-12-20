@@ -1,6 +1,6 @@
 name: Build FB MOBILE
 
-'on':
+on:
   workflow_dispatch:
   push:
     branches:
