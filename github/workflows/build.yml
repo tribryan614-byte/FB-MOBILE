@@ -31,4 +31,3 @@ jobs:
         with:
           name: FB-MOBILE
           path: app/build/outputs/apk/debug/*.apk
-
