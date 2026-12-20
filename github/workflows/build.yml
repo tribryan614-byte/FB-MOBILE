@@ -1,4 +1,4 @@
-name: Build REY GAME ONLINE
+name: FB MOBILE 
 
 on:
   workflow_dispatch:
