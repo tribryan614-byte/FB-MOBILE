@@ -1,6 +1,6 @@
-name: build FB MOBILE
+name: Build FB MOBILE
 
-on:
+'on':
   workflow_dispatch:
   push:
     branches:
@@ -29,5 +29,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: REY-GAME-ONLINE
+          name: FB-MOBILE
           path: app/build/outputs/apk/debug/*.apk
