@@ -1,4 +1,4 @@
-name: FB MOBILE 
+name: build FB MOBILE 
 
 on:
   workflow_dispatch:
